@@ -9,9 +9,15 @@ Computational scientific report for the QML course (QST CSIC Master, 2026–2027
 - `requirements.txt`: Python dependencies.
 
 ## Reproduction
-Tested with **Python 3.12.2** on Windows:
+Tested with **Python 3.12.2** on Windows (`q.seed_rand(42)` fixed in the setup cell):
+
 ```bash
 python -m venv .venv
-# Activate .venv, then:
+# Windows (PowerShell): .venv\Scripts\Activate.ps1
+# Windows (CMD):        .venv\Scripts\activate.bat
+# Linux / macOS:        source .venv/bin/activate
 pip install -r requirements.txt
 jupyter lab report.ipynb
+```
+
+Execute all cells sequentially (**Run → Run All Cells**) to regenerate every table in `data/` and every figure in `figures/`.
